@@ -1,0 +1,31 @@
+# ===== 编译输出：每次编译都会重新生成，不用存 =====
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.axf
+*.crf
+*.dep
+*.lnp
+*.htm
+
+# ===== ST HAL 库：由 .ioc 一键重新生成，20 个工程各存一份太浪费 =====
+Drivers/
+
+# ===== IDE 缓存与本地调试配置 =====
+.metadata/
+.settings/
+*.launch
+*.uvguix.*
+*.bak
+
+# ===== 系统文件 =====
+Thumbs.db
+desktop.ini
+.DS_Store
